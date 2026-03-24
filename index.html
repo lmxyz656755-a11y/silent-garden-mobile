@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silent Garden</title>
+    <meta
+      name="description"
+      content="A mobile-first emotional space that changes with local light."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-stage">
+      <div class="device-shell" aria-hidden="true">
+        <div class="device-bezel"></div>
+      </div>
+
+      <main class="scene" aria-label="Silent Garden">
+        <div class="device-status" aria-hidden="true">
+          <span class="status-text" data-status-source>Local Light</span>
+          <span class="status-dot"></span>
+        </div>
+
+        <div class="background-layer" aria-hidden="true">
+          <div class="background-gradient"></div>
+          <div class="sun-glow"></div>
+          <div class="sun-echo"></div>
+          <div class="glass-beam glass-beam-left"></div>
+          <div class="glass-beam glass-beam-right"></div>
+          <div class="vignette"></div>
+        </div>
+
+        <div class="atmosphere-layer" aria-hidden="true">
+          <div class="mist mist-top"></div>
+          <div class="mist mist-middle"></div>
+          <div class="mist mist-bottom"></div>
+          <div class="particle-field">
+            <span class="particle particle-1"></span>
+            <span class="particle particle-2"></span>
+            <span class="particle particle-3"></span>
+            <span class="particle particle-4"></span>
+            <span class="particle particle-5"></span>
+            <span class="particle particle-6"></span>
+          </div>
+        </div>
+
+        <div class="plant-layer" aria-hidden="true">
+          <div class="ground-glow"></div>
+          <div class="foreground-wash foreground-wash-left"></div>
+          <div class="foreground-wash foreground-wash-right"></div>
+
+          <div class="plant plant-back">
+            <div class="plant-form">
+              <span class="stem"></span>
+              <span class="leaf leaf-1"></span>
+              <span class="leaf leaf-2"></span>
+              <span class="leaf leaf-3"></span>
+            </div>
+          </div>
+
+          <div class="plant plant-main">
+            <div class="plant-form">
+              <span class="stem"></span>
+              <span class="leaf leaf-1"></span>
+              <span class="leaf leaf-2"></span>
+              <span class="leaf leaf-3"></span>
+              <span class="leaf leaf-4"></span>
+              <span class="leaf leaf-5"></span>
+              <span class="bloom bloom-1"></span>
+              <span class="bloom bloom-2"></span>
+              <span class="dew dew-1"></span>
+              <span class="dew dew-2"></span>
+              <span class="dew dew-3"></span>
+            </div>
+          </div>
+        </div>
+
+        <section class="content-layer" aria-live="polite">
+          <p class="time-mark" data-time>00:00</p>
+          <div class="copy-block">
+            <p class="state-mark" data-state-label>清晨</p>
+            <h1 class="slogan">让情绪先坐一会。</h1>
+            <p class="state-copy" data-state-copy>光很轻，植物刚刚醒来。</p>
+          </div>
+        </section>
+
+        <div class="home-indicator" aria-hidden="true"></div>
+      </main>
+    </div>
+  </body>
+</html>
